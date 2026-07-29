@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>e-dway / hopOnMobility — Scheda Tecnica</title>
+<meta name="description" content="La piattaforma completa per il noleggio e lo sharing di veicoli: flotte connesse, noleggi, prenotazioni e pagamenti in un'unica soluzione.">
+<style>
+  :root {
+    --brand: #0e7c66;
+    --brand-dark: #0a5c4c;
+    --ink: #1d2a28;
+    --muted: #5c6b68;
+    --bg: #ffffff;
+    --bg-soft: #f2f7f6;
+    --line: #dde7e5;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(135deg, var(--brand-dark), var(--brand));
+    color: #fff;
+    padding: 4.5rem 1.5rem 4rem;
+    text-align: center;
+  }
+  .hero .logo {
+    font-size: .95rem; letter-spacing: .18em; text-transform: uppercase;
+    opacity: .85; margin-bottom: 1rem;
+  }
+  .hero h1 { font-size: clamp(1.7rem, 4vw, 2.7rem); font-weight: 700; max-width: 52rem; margin: 0 auto .9rem; line-height: 1.25; }
+  .hero p { max-width: 44rem; margin: 0 auto; font-size: 1.08rem; opacity: .93; }
+  main { max-width: 62rem; margin: 0 auto; padding: 0 1.5rem 4rem; }
+  section { margin-top: 3.5rem; }
+  h2 {
+    font-size: 1.45rem; margin-bottom: 1.4rem; color: var(--brand-dark);
+    display: flex; align-items: center; gap: .6rem;
+  }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; }
+  @media (max-width: 720px) { .cols { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--bg-soft); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 1.5rem 1.6rem;
+  }
+  .card h3 { font-size: 1.05rem; margin-bottom: .8rem; color: var(--brand-dark); }
+  .card ul { list-style: none; }
+  .card li { padding-left: 1.5rem; position: relative; margin-bottom: .55rem; }
+  .card li::before { content: "✓"; position: absolute; left: 0; color: var(--brand); font-weight: 700; }
+  .diagram {
+    background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 1.5rem; text-align: center; overflow-x: auto;
+  }
+  .diagram p.caption { font-size: .95rem; color: var(--muted); margin-top: 1rem; text-align: left; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  th, td { text-align: left; padding: .75rem 1rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--bg-soft); color: var(--brand-dark); font-size: .9rem; text-transform: uppercase; letter-spacing: .05em; }
+  tr:last-child td { border-bottom: none; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .chip {
+    background: #fff; border: 1px solid var(--line); border-radius: 999px;
+    padding: .45rem 1rem; font-size: .95rem;
+  }
+  .chip strong { color: var(--brand-dark); font-weight: 600; }
+  .pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.2rem; }
+  .pillar { border: 1px solid var(--line); border-radius: var(--radius); padding: 1.3rem 1.4rem; }
+  .pillar h3 { font-size: 1rem; color: var(--brand-dark); margin-bottom: .5rem; }
+  .pillar p { font-size: .95rem; color: var(--muted); }
+  footer {
+    margin-top: 4rem; padding: 2.5rem 1.5rem; background: var(--ink); color: #cfe0dc;
+    text-align: center; font-size: .95rem;
+  }
+  footer a { color: #8fd4c4; text-decoration: none; }
+  .table-wrap { overflow-x: auto; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="logo">e-dway · hopOnMobility</div>
+  <h1>La piattaforma completa per il noleggio e lo sharing di veicoli</h1>
+  <p>Bici, e-bike, monopattini, scooter, Vespe, barche: gestione di flotte connesse, noleggi, prenotazioni e pagamenti da un'unica piattaforma — per gli operatori e per i loro clienti.</p>
+</header>
+
+<main>
+
+<section>
+  <h2>Cosa offre</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>Per l'operatore</h3>
+      <ul>
+        <li>Back-office web completo: veicoli, flotte, noleggi, clienti, tariffe, coupon, report</li>
+        <li>Noleggio da banco con flusso guidato: prenotazione, check-in con documenti e foto via QR code, firma digitale dallo smartphone del cliente, check-out con controfirma</li>
+        <li>Contratti e ricevute PDF generati automaticamente e inviati via email</li>
+        <li>Monitoraggio IoT in tempo reale: posizione, batteria, blocco/sblocco da remoto, geofence e aree operative</li>
+        <li>Multi-tenant e multi-flotta, con configurazione e branding per ogni operatore</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Per il cliente finale</h3>
+      <ul>
+        <li>App mobile white-label (iOS e Android) personalizzata con il brand dell'operatore</li>
+        <li>Mappa dei veicoli disponibili, noleggio, sblocco e pagamento in-app</li>
+        <li>Documenti, firma e comunicazioni completamente digitali</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Architettura</h2>
+  <div class="diagram">
+    <pre class="mermaid">
+flowchart LR
+    subgraph Canali
+        A[Back-office web]
+        B[App mobile white-label]
+        C[Sito web]
+    end
+    G[API Gateway]
+    subgraph Piattaforma
+        V[Core: noleggi, flotte,<br/>utenti, pagamenti]
+        M[Mappe e geolocalizzazione]
+        N[Notifiche e documenti]
+    end
+    subgraph Veicoli
+        IOT[Dispositivi IoT a bordo<br/>multi-protocollo]
+    end
+    A --> G
+    B --> G
+    C --> G
+    G --> V
+    G --> M
+    V --> N
+    IOT --> V
+    </pre>
+    <p class="caption">Architettura a microservizi dietro un API gateway unico: il core gestisce il ciclo di vita completo di noleggi e flotte, servizi dedicati coprono mappe, notifiche, documenti e integrazioni. I veicoli comunicano tramite i principali middleware telematici del mercato — la piattaforma è <strong>indipendente dall'hardware di bordo</strong>.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Stack tecnologico</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Livello</th><th>Tecnologie</th></tr>
+    <tr><td>Back-office</td><td>Angular, interfaccia responsive con mappe interattive</td></tr>
+    <tr><td>App mobile</td><td>Flutter — un unico codice, app native iOS e Android</td></tr>
+    <tr><td>API e servizi</td><td>Python (Django, FastAPI), architettura a microservizi</td></tr>
+    <tr><td>Dati</td><td>PostgreSQL/PostGIS (dati geospaziali nativi), Redis, streaming eventi Kafka</td></tr>
+    <tr><td>Documenti</td><td>Generazione PDF automatica di contratti e ricevute da template personalizzabili</td></tr>
+    <tr><td>Infrastruttura</td><td>Container Docker, orchestrazione a cluster, deploy continuo</td></tr>
+  </table>
+  </div>
+</section>
+
+<section>
+  <h2>Integrazioni</h2>
+  <div class="chips">
+    <span class="chip"><strong>Pagamenti:</strong> Stripe — carte, pre-autorizzazioni, wallet, pacchetti</span>
+    <span class="chip"><strong>Telematica:</strong> Teltonika, Segway, Invers, Linka, 2hire…</span>
+    <span class="chip"><strong>Canali di vendita:</strong> OTA (Regiondo), feed GBFS</span>
+    <span class="chip"><strong>Identità:</strong> SSO aziendale (Keycloak)</span>
+    <span class="chip"><strong>Comunicazioni:</strong> email, push, bot Telegram</span>
+    <span class="chip"><strong>Automazioni:</strong> workflow configurabili (n8n)</span>
+  </div>
+</section>
+
+<section>
+  <h2>Sicurezza, scalabilità, qualità</h2>
+  <div class="pillars">
+    <div class="pillar">
+      <h3>Multi-tenancy nativa</h3>
+      <p>Isolamento di dati, configurazione e branding per ogni operatore, con sotto-flotte e punti noleggio multipli.</p>
+    </div>
+    <div class="pillar">
+      <h3>Autenticazione centralizzata</h3>
+      <p>SSO e gestione ruoli per operatori, manager e amministratori.</p>
+    </div>
+    <div class="pillar">
+      <h3>Scalabilità orizzontale</h3>
+      <p>Ogni servizio è containerizzato e scala in modo indipendente sul cluster.</p>
+    </div>
+    <div class="pillar">
+      <h3>Osservabilità</h3>
+      <p>Metriche, log strutturati e monitoraggio di tutti i servizi.</p>
+    </div>
+    <div class="pillar">
+      <h3>Qualità del software</h3>
+      <p>Test automatizzati sul core con soglia di copertura in CI e suite end-to-end sui flussi di noleggio completi, dal browser al database.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  Per approfondimenti tecnici, demo o documentazione API: <a href="https://www.hoponmobility.com">hoponmobility.com</a> · team e-dway
+</footer>
+
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+  mermaid.initialize({ startOnLoad: true, theme: "neutral" });
+</script>
+
+</body>
+</html>
